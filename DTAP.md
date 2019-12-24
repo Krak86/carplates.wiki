@@ -1,48 +1,49 @@
-# Development (devs):
-* 	Unit Testing
+# Development (devs) [localhost]:
+* 	Unit Testing // Jest
 * 	Integration Testing
 * 	Mutation Testing
-* 	Static Testing
-# Testing (devs, testers) /System testing, QA:
-* 	Smoke Testing
-* 	Documentation Testing
-* 	e2e Testing
+* 	Code Review
+* 	Linters Analysis // ES Lint, TS Lint
+# Testing/System testing/QA (devs, testers) [https://carsua.pp.ua]:
+* 	Static Code Analysis // SonarQube CE
+* 	Smoke Testing // Azure pipeline build
+* 	License Risks and Compliance Testing // WhiteSource Bolt
+* 	Static Testing/Documentation Testing
+* 	e2e Testing // Cypress js
 * 	Exception handling Testing
-* 	Usability Testing
-* 	GUI Testing
+* 	UX Testing
+* 	UI Testing
 * 	Browser Compatibility Testing
-* 	Accessibility Testing
+* 	Accessibility Testing // Lighthouse
 * 	Localization Testing
-* 	SEO Testing
-* 	PWA Testing
-* 	Best Practicies Testing
+* 	SEO Testing // Lighthouse
+* 	PWA Testing // Lighthouse
+* 	Best Practicies Testing // Lighthouse
 * 	Recoverability Testing
 * 	Interoperability Testing
 * 	Performance Testing
-* 	Load Testing
+* 	Load Testing/Volume Testing
 * 	Scalability Testing
 * 	Reliability Testing
 * 	Regression Testing
-* 	Security Testing
+* 	Security Testing // OWASP ZAP, w3af
 * 	Vulnerability Testing
+* 	Penetration Testing
 * 	Compatibility Testing
 * 	Backward Compatibility Testing
-* 	Volume Testing
 * 	Stress Testing
 * 	Sanity Testing
 * 	Exploratory Testing
 * 	Gorilla Testing
-* 	Monkey Testing
+* 	Monkey Testing/Random Testing/Fuzzing Testing
 * 	Ad-hoc Testing
 * 	Install/Uninstall Testing
-* 	Compliance Testing
-# Acceptance (customers, users) /Staging, Pre-Prod, Fail-Over, UAT:
-
-* User Acceptance Testing (UAT)
+# Acceptance/Staging/Pre-Prod/Fail-Over/UAT (customers, users):
+* 	User Acceptance Testing (UAT)
 * 	Business Acceptance Testing (BAT)
 * 	Contract Acceptance Testing (CAT)
 * 	Regulations/Compliance Acceptance Testing (RAT)
 * 	Alpha Testing
 * 	Beta Testing/Field Testing
 * 	A/B Testing	
-# Production (users):
+# Production (users)  [https://carsua.app]:
