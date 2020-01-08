@@ -1,10 +1,10 @@
-#Development (devs) [localhost]:
+# Development (devs) [localhost]:
 *	Unit Testing // [Jest](https://jestjs.io/)
 *	Integration Testing
 *	Mutation Testing // [Stryker](https://stryker-mutator.io/)
 *	Linters Analysis // [Strict Type-Checking](https://www.typescriptlang.org/docs/handbook/type-checking-javascript-files.html), [TS Lint](https://palantir.github.io/tslint/)
 *	Code Review
-#Testing/System testing/QA (devs, testers) [https://carsua.pp.ua](https://carsua.pp.ua):
+# Testing/System testing/QA (devs, testers) [https://carsua.pp.ua](https://carsua.pp.ua):
 *	Static Code Analysis // [SonarCloud](https://sonarcloud.io)
 *	Smoke Testing // [Azure DevOps build](https://azure.microsoft.com/en-us/services/devops/)
 *	License Risks and Compliance Testing // [WhiteSource Bolt](https://bolt.whitesourcesoftware.com/)
