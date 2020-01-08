@@ -14,9 +14,9 @@
 *	UX Testing
 *	UI Testing
 *	Browser Compatibility Testing // [browserstack](browserstack), [lambdatest](https://www.lambdatest.com)
-*CSS validation // [jigsaw.w3.org/css-validator](https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fcarsua.app%2F%23%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=en)
-*HTML validation // [validator.w3.org](https://validator.w3.org/nu/?doc=https%3A%2F%2Fcarsua.pp.ua%2F)
-*Image validation // [internetmarketingninjas.com/broken-links-tool](https://www.internetmarketingninjas.com/broken-links-tool)
+* CSS validation // [jigsaw.w3.org/css-validator](https://jigsaw.w3.org/css-validator/validator?uri=https%3A%2F%2Fcarsua.app%2F%23%2F&profile=css3svg&usermedium=all&warning=1&vextwarning=&lang=en)
+* HTML validation // [validator.w3.org](https://validator.w3.org/nu/?doc=https%3A%2F%2Fcarsua.pp.ua%2F)
+* Image validation // [internetmarketingninjas.com/broken-links-tool](https://www.internetmarketingninjas.com/broken-links-tool)
 *	Accessibility Testing // [Lighthouse](https://lighthouse-dot-webdotdevsite.appspot.com//lh/html?url=https://carsua.pp.ua)
 *	Localization Testing // [https://validator.w3.org/i18n-checker](https://validator.w3.org/i18n-checker/check?uri=https://carsua.pp.ua/#validate-by-uri+)
 *	SEO Testing // [Lighthouse](https://lighthouse-dot-webdotdevsite.appspot.com//lh/html?url=https://carsua.pp.ua)
