@@ -1,15 +1,15 @@
 # Development (devs) [localhost]:
-*	Unit Testing // [Jest](https://jestjs.io/)
+*	Unit Testing // [Jest](https://jestjs.io)
 *	Integration Testing
-*	Mutation Testing // [Stryker](https://stryker-mutator.io/)
-*	Linters Analysis // [Strict Type-Checking](https://www.typescriptlang.org/docs/handbook/type-checking-javascript-files.html), [TS Lint](https://palantir.github.io/tslint/)
+*	Mutation Testing // [Stryker](https://stryker-mutator.io)
+*	Linters Analysis // [Strict Type-Checking](https://www.typescriptlang.org/docs/handbook/type-checking-javascript-files.html), [TS Lint](https://palantir.github.io/tslint), [Codescene.io](https://codescene.io)
 *	Code Review
 # Testing/System testing/QA (devs, testers) [https://carsua.pp.ua](https://carsua.pp.ua):
 *	Static Code Analysis // [SonarCloud](https://sonarcloud.io)
-*	Smoke Testing // [Azure DevOps build](https://azure.microsoft.com/en-us/services/devops/)
-*	License Risks and Compliance Testing // [WhiteSource Bolt](https://bolt.whitesourcesoftware.com/)
-*	Static Testing/Documentation Testing
-*	e2e Testing // [Cypress js](https://www.cypress.io/)
+*	Smoke Testing // [Azure DevOps build](https://azure.microsoft.com/en-us/services/devops)
+*	License Risks and Compliance Testing // [WhiteSource Bolt](https://bolt.whitesourcesoftware.com)
+*	Documentation Testing
+*	e2e Testing // [Cypress js](https://www.cypress.io)
 *	Exception handling Testing
 *	UX Testing
 *	UI Testing
@@ -28,7 +28,7 @@
 *	Load Testing/Volume Testing
 *	Scalability Testing
 *	Reliability Testing
-*	Regression Testing // [Cypress js](https://www.cypress.io/)
+*	Regression Testing // [Cypress js](https://www.cypress.io)
 *	Security Testing // [OWASP ZAP](https://www.zaproxy.org), [w3af](https://github.com/andresriancho/w3af)
 *	Vulnerability Testing // [OWASP ZAP](https://www.zaproxy.org)
 *	Penetration Testing // [OWASP ZAP](https://www.zaproxy.org)
@@ -39,7 +39,7 @@
 *	Gorilla Testing
 *	Monkey Testing/Random Testing/Fuzzing Testing
 *	Ad-hoc Testing
-*	Install/Uninstall Testing // [Azure DevOps release](https://azure.microsoft.com/en-us/services/devops/)
+*	Install/Uninstall Testing // [Azure DevOps release](https://azure.microsoft.com/en-us/services/devops)
 # Acceptance/Staging/Pre-Prod/Fail-Over/UAT (customers, users):
 * 	User Acceptance Testing (UAT)
 * 	Business Acceptance Testing (BAT)
