@@ -29,9 +29,9 @@
 *	Scalability Testing
 *	Reliability Testing
 *	Regression Testing // [Cypress js](https://www.cypress.io/)
-*	Security Testing // OWASP ZAP, w3af
-*	Vulnerability Testing // OWASP ZAP
-*	Penetration Testing // OWASP ZAP
+*	Security Testing // [OWASP ZAP](https://www.zaproxy.org), [w3af](https://github.com/andresriancho/w3af)
+*	Vulnerability Testing // [OWASP ZAP](https://www.zaproxy.org)
+*	Penetration Testing // [OWASP ZAP](https://www.zaproxy.org)
 *	Compatibility Testing
 *	Backward Compatibility Testing
 *	Stress Testing
